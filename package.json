@@ -4,13 +4,15 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
+    "postinstall": "node scripts/fetch-pdfium.mjs --soft",
+    "setup:pdfium": "node scripts/fetch-pdfium.mjs",
     "dev": "concurrently -k -n web,api \"vite\" \"cargo run -p yunyi-server\"",
     "dev:web": "vite",
     "dev:api": "cargo run -p yunyi-server",
     "build": "tsc --noEmit && vite build",
     "start": "cargo run --release -p yunyi-server",
     "tauri": "cargo tauri",
-    "desktop": "cargo tauri build --debug --no-bundle",
+    "desktop": "node scripts/fetch-pdfium.mjs && cargo tauri build --debug --no-bundle",
     "test": "pnpm test:rust && pnpm test:parity",
     "test:rust": "cargo test -p yunyi-core -p yunyi-server",
     "test:parity": "cargo build -p yunyi-server && node --test \"tests/parity/*.test.js\""

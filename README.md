@@ -25,7 +25,7 @@ pnpm dev                  # 前端 http://localhost:5173,后端 http://127.0.0.1
 - 浏览器端:前端经 HTTP 访问 `yunyi-server`(`crates/server`)。
 - 桌面端:Tauri 壳(`src-tauri`),**不监听任何端口**。前端通过 Tauri 命令把请求交给同一个 axum 路由(`yunyi_core::ipc`);上传图片通过自定义协议 `yunyi` 读取;下载走系统「另存为」对话框。
 - 桌面端数据目录为系统应用数据目录(`DATA_DIR` 可覆盖);翻译引擎不再来自 `.env`,登录后在「账号设置 → 翻译引擎」里添加。
-- PDF 文本抽取使用 pdfium。把对应平台的 pdfium 动态库放到 `vendor/pdfium/bin/`(Windows 为 `pdfium.dll`,桌面端打包时随应用带上),或用 `PDFIUM_LIB_PATH` 指向其目录;缺失时仅 PDF 相关功能返回错误。
+- PDF 文本抽取使用 pdfium。`pnpm install` 会自动从 [pdfium-binaries](https://github.com/bblanchon/pdfium-binaries) 下载对应平台的动态库到 `vendor/pdfium/bin/`(已存在则跳过;下载失败只告警)。可手动运行 `pnpm setup:pdfium` 重试;网络受限时设置 `PDFIUM_URL` 指向镜像上的 `.tgz`,或自行放入动态库,也可用 `PDFIUM_LIB_PATH` 指向其目录。缺失时仅 PDF 相关功能返回错误。
 
 ## 翻译引擎
 
