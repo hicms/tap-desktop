@@ -1,0 +1,39 @@
+[package]
+name = "yunyi-core"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "yunyi_core"
+path = "src/lib.rs"
+
+[dependencies]
+axum = { version = "0.8.9", features = ["multipart"] }
+bytes = "1.12.2"
+dotenvy = "0.15.7"
+ego-tree = "0.11.1"
+encoding_rs = "0.8.44"
+futures-util = "0.3.34"
+hex = "0.4.3"
+httpdate = "1.0.3"
+image = { version = "0.25", default-features = false, features = ["png", "jpeg", "webp", "gif", "bmp"] }
+mime_guess = "2.0.5"
+multer = "3.1.0"
+ort = "2.0.0-rc.15"
+pdfium-render = "0.9.6"
+percent-encoding = "2.3.2"
+rand = "0.10.4"
+regex = "1.13.2"
+reqwest = { version = "0.13.5", default-features = false, features = ["stream", "rustls"] }
+rusqlite = { version = "0.43.0", features = ["bundled"] }
+scraper = "0.29.0"
+scrypt = "0.12.0"
+serde = { version = "1.0.229", features = ["derive"] }
+serde_urlencoded = "0.7.1"
+serde_json = { version = "1.0.154", features = ["preserve_order"] }
+subtle = "2.6.1"
+tokio = { version = "1.54.1", features = ["full"] }
+tower = { version = "0.5.3", features = ["util"] }
+url = "2.5.9"
+tower-http = { version = "0.7.1", features = ["normalize-path"] }
+zip = { version = "9.9.0", default-features = false, features = ["deflate"] }

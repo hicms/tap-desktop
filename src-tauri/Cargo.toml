@@ -1,0 +1,20 @@
+[package]
+name = "yunyi-desktop"
+version = "0.1.0"
+edition = "2021"
+description = "云译 desktop shell"
+publish = false
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+yunyi-core = { path = "../crates/core" }
+tauri = { version = "2", features = ["image-png"] }
+tauri-plugin-dialog = "2"
+dotenvy = "0.15.7"
+percent-encoding = "2.3.2"
+serde_json = "1"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Graphics_Dwm", "Win32_Graphics_Gdi", "Win32_System_LibraryLoader", "Win32_UI_HiDpi", "Win32_UI_WindowsAndMessaging"] }

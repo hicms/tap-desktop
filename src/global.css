@@ -1,0 +1,60 @@
+body {
+  background: var(--color-background-body);
+  color: var(--color-text-primary);
+}
+
+/* The desktop window has no system title bar; this strip floats over the top of the page as its drag area and holds the window buttons. */
+.titlebar {
+  position: fixed;
+  inset: 0 0 auto 0;
+  z-index: 10000;
+  display: flex;
+  justify-content: flex-end;
+  height: 32px;
+  user-select: none;
+}
+.titlebar-btn {
+  display: grid;
+  place-items: center;
+  width: 46px;
+  height: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--color-text-primary);
+  cursor: default;
+}
+.titlebar-btn:hover {
+  background: color-mix(in srgb, var(--color-text-primary) 8%, transparent);
+}
+.titlebar-close:hover {
+  background: #e81123;
+  color: #fff;
+}
+
+/* The lg text input fixes its control at 14px; the login form wants body-size text and a green in-field action. */
+.astryx-text-input[data-size='lg'] input {
+  font-size: 1rem;
+}
+.astryx-input-group .astryx-button[data-variant='ghost'] {
+  color: var(--color-text-accent);
+}
+.astryx-text-input[data-size='lg'] {
+  min-height: 52px;
+  border-color: #d9dee1;
+}
+.astryx-input-group {
+  align-items: center;
+  border: 1px solid #d9dee1;
+  border-radius: 12px;
+  min-height: 52px;
+}
+.astryx-input-group:focus-within {
+  border-color: var(--color-accent);
+}
+.astryx-input-group .astryx-text-input {
+  min-height: 50px;
+  border: none;
+  box-shadow: none;
+  background: transparent;
+}

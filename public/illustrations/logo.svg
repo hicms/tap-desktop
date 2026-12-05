@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="tile-fill" x1="123" y1="887" x2="887" y2="110" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00b51b"/>
+      <stop offset=".55" stop-color="#00d32b"/>
+      <stop offset="1" stop-color="#0ce34b"/>
+    </linearGradient>
+    <radialGradient id="tile-light" cx="805" cy="78" r="608" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#6bfa7b" stop-opacity=".65"/>
+      <stop offset="1" stop-color="#19e83b" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="corner-light" x1="635" y1="37" x2="933" y2="224" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#a0ffa5" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#a0ffa5" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g id="app-tile">
+    <path fill="url(#tile-fill)" d="M293 37H731C869 37 974 142 974 279V731C974 873 873 978 731 978H293C151 978 46 873 46 731V279C46 142 151 37 293 37Z"/>
+    <path fill="url(#tile-light)" d="M293 37H731C869 37 974 142 974 279V731C974 873 873 978 731 978H293C151 978 46 873 46 731V279C46 142 151 37 293 37Z"/>
+  </g>
+  <g id="surface-highlight">
+    <path fill="url(#corner-light)" d="M576 37H731C827 37 910 91 946 178 923 215 887 233 841 229 722 215 617 142 576 37Z"/>
+  </g>
+  <g id="speech-bubble">
+    <path fill="#fffff7" fill-rule="evenodd" d="M507 178C709 178 873 325 873 507 873 690 713 832 512 832 462 832 411 823 366 805L261 859C233 873 206 855 215 823L242 727C174 672 133 594 133 507 133 325 297 178 507 178ZM507 224C325 224 183 352 183 507 183 585 219 654 283 704 293 713 297 722 293 736L270 805 352 759C357 754 366 754 375 759 416 773 462 782 512 782 690 782 827 658 827 507 827 352 686 224 507 224Z"/>
+  </g>
+  <g id="translation-symbol">
+    <path fill="#fffff7" fill-rule="evenodd" d="M274 544 366 334C375 311 389 302 411 302 430 302 443 311 453 334L535 544C544 562 535 576 517 581 498 585 485 576 480 558L462 503H357L334 558C329 576 315 585 297 581 279 576 270 562 274 544ZM375 457H443L411 361Z"/>
+    <path fill="#fffff7" d="M530 457H585V443C585 421 594 407 613 407 631 407 640 421 640 443V457H718C736 457 745 466 745 480 745 494 736 503 718 503H690C677 544 658 576 631 603 654 622 681 635 709 645 727 649 736 663 727 681 722 695 709 699 690 690 654 677 622 658 599 635 567 658 530 677 485 690 466 695 453 686 448 672 439 654 448 640 466 635 507 626 539 613 567 594 549 571 535 549 526 526 517 507 526 494 544 494 558 494 567 503 576 517L599 558C622 539 635 521 645 503H530C517 503 507 494 507 480 507 466 517 457 530 457Z"/>
+  </g>
+</svg>

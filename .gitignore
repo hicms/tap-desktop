@@ -1,0 +1,33 @@
+node_modules
+/.plan/
+dist
+.env
+data/
+analysis/
+*.log
+target/
+src-tauri/gen/
+vendor/
+
+# build / release output
+release-portable/
+*.tsbuildinfo
+
+# tesseract.js language cache (downloaded at runtime)
+*.traineddata
+
+# local env overrides (keep .env.example)
+.env.*
+!.env.example
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# local database files
+*.db
+*.db-shm
+*.db-wal
